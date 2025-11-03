@@ -1,0 +1,14 @@
+name = "cloudflare-prompt-library"
+
+compatibility_date = "2023-10-30"
+
+# D1 Database binding for your Pages Function
+[[d1_databases]]
+binding = "DB" # This binding MUST match the name used in the function (context.env.DB)
+database_name = "prompt-counts"
+database_id = "9f7208e1-d6b6-4b92-9a77-42c935a1162d" # Your D1 database ID
+
+# Configuration for building your React app
+[pages_build]
+build_command = "npm run build"
+build_output_dir = "dist"
